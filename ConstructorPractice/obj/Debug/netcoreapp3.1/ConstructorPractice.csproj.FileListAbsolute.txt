@@ -1,0 +1,14 @@
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\bin\Debug\netcoreapp3.1\ConstructorPractice.exe
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\bin\Debug\netcoreapp3.1\ConstructorPractice.deps.json
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\bin\Debug\netcoreapp3.1\ConstructorPractice.runtimeconfig.json
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\bin\Debug\netcoreapp3.1\ConstructorPractice.runtimeconfig.dev.json
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\bin\Debug\netcoreapp3.1\ConstructorPractice.dll
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\bin\Debug\netcoreapp3.1\ConstructorPractice.pdb
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.csproj.AssemblyReference.cache
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.AssemblyInfoInputs.cache
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.AssemblyInfo.cs
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.csproj.CoreCompileInputs.cache
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.dll
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.pdb
+C:\Users\manju\source\repos\ConstructorPractice\ConstructorPractice\obj\Debug\netcoreapp3.1\ConstructorPractice.genruntimeconfig.cache
